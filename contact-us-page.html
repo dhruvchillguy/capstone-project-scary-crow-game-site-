@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        /* Background Image */
+        body {
+            margin: 0;
+            padding: 0;
+            background: url("assets/callingbg.png") no-repeat center center/cover;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.7); /* black bar behind nav */
+            padding: 15px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 0;
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .navbar a.active {
+            border-bottom: 2px solid red;
+        }
+
+        /* CONTACT SECTION */
+        .contact-container {
+            padding-top: 120px;
+            text-align: center;
+            color: white;
+        }
+
+        .contact-container h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .social-icons {
+            margin: 25px 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .social-icons img {
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .social-icons img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Email + Phone Box */
+        .info-box {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        /* Complaint Box */
+        .complaint-box {
+            margin: 40px auto;
+            width: 60%;
+            background: rgba(0,0,0,0.6);
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .complaint-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .complaint-box form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .complaint-box input,
+        .complaint-box textarea {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .complaint-box button {
+            padding: 12px;
+            background: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.8);
+            color: white;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+        <h1>Contact Us</h1>
+        <p>We are here to help you! Reach out through any platform below:</p>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="https://instagram.com" target="_blank">
+                <img src="assets/insta.png" alt="Instagram">
+            </a>
+
+            <a href="https://x.com" target="_blank">
+                <img src="assets/x.png" alt="X">
+            </a>
+
+            <a href="https://discord.com" target="_blank">
+                <img src="assets/discord.png" alt="Discord">
+            </a>
+
+            <a href="https://reddit.com" target="_blank">
+                <img src="assets/reddit.png" alt="Reddit">
+            </a>
+        </div>
+
+        <!-- Email + Contact -->
+        <div class="info-box">
+            <p><strong>Email:</strong> dhruvkhare200@gmail.com</p>
+            <p><strong>Phone:</strong> 9250385458</p>
+        </div>
+
+        <!-- Complaint Form -->
+        <div class="complaint-box">
+            <h2>Submit a Complaint or Bug Report</h2>
+            <form>
+                <label>Your Name</label>
+                <input type="text" required>
+
+                <label>Your Email</label>
+                <input type="email" required>
+
+                <label>Describe the Issue</label>
+                <textarea rows="6" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Spider-Man Fan Game | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
