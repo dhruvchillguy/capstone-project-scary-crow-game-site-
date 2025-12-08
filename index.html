@@ -8,6 +8,136 @@
 
 <style>
 
+* {
+    box-sizing: border-box;
+}
+
+img, video {
+    max-width: 100%;
+}
+@media (max-width: 1024px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #bg-video {
+        object-fit: cover;
+        height: 70vh;
+    }
+
+    .hero-wrapper h2 {
+        font-size: 32px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .hero-wrapper {
+        padding: 20px;
+    }
+
+    .hero-wrapper h2 {
+        font-size: 28px;
+    }
+
+    .hero-wrapper p {
+        font-size: 16px;
+    }
+
+    .play-btn {
+        width: 120px;
+    }
+
+    .separator img {
+        width: 80px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        width: 90%;
+        margin: auto;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .faq-box {
+        width: 90%;
+        margin: auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    .hero-wrapper h2 {
+        font-size: 24px;
+    }
+
+    .hero-wrapper p {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .play-btn {
+        width: 100px;
+    }
+
+    #bg-video {
+        height: 60vh;
+    }
+
+    .card h3 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+}
 
 </style>
 </head>
@@ -21,6 +151,7 @@
         <a href="#characters">Powers</a>
         <a href="#faq">FAQ</a>
         <a href="contact-us-page.html">Contact</a>
+        <a href="login.html">Login</a>
     </nav>
 </header>
 
@@ -80,7 +211,7 @@
 </section>
 
 <footer>
-    <p>© 2025 Spider-Man Fan Game — Made by Dhruv</p>
+    <p>© 2025 Spider-Verse Game — Made by Dhruv</p>
 </footer>
 
 </body>
